@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#050507" />
+  <meta name="description" content="Personal portfolio of Jad Andrei G. Agsamosam — 4th Year Computer Science student in Lipa City, Batangas building AI and web solutions." />
+  <title>Jad Andrei G. Agsamosam — Computer Science Portfolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Social Preview / Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jad-andrei-portfolio.vercel.app/" />
+  <meta property="og:title" content="Jad Andrei G. Agsamosam — Computer Science Portfolio" />
+  <meta property="og:description" content="4th-year Computer Science student in Lipa City, Batangas building accessible AI &amp; web systems, including SIGNSENSE." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Jad Andrei G. Agsamosam — Computer Science Portfolio" />
+  <meta name="twitter:description" content="4th-year Computer Science student in Lipa City, Batangas building accessible AI &amp; web systems, including SIGNSENSE." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Jad Andrei G. Agsamosam Home">
+        <span class="brand-mark" aria-hidden="true">JA</span>
+        <span class="brand-name">Jad Andrei</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="status-pill reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Open to internships &amp; collaborations</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Building accessible AI &amp; web systems with
+          <span class="accent-text">purpose and clarity.</span>
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Hi, I'm Jad Andrei G. Agsamosam — a 4th-year Computer Science student from Lipa City, Batangas
+          passionate about applied artificial intelligence, web engineering, and assistive technology.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn btn-primary">
+            View Selected Work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+
+        <dl class="hero-metrics reveal">
+          <div class="metric">
+            <dt>Degree</dt>
+            <dd>B.S. Computer Science</dd>
+          </div>
+          <div class="metric">
+            <dt>Year Level</dt>
+            <dd>4th Year Student</dd>
+          </div>
+          <div class="metric">
+            <dt>Location</dt>
+            <dd>Lipa City, Batangas</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About</span>
+          <h2 class="section-title" id="about-heading">A generalist mindset with a bias for shipping.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I'm Jad Andrei G. Agsamosam, a 4th-year Bachelor of Science in Computer Science student
+              based in Lipa City, Batangas. I enjoy building practical software that solves real-world
+              problems — from web applications to machine learning systems.
+            </p>
+            <p>
+              My recent focus is on assistive AI technology, exploring how browser-based neural
+              networks and clean interfaces can make everyday communication more inclusive without
+              specialized hardware.
+            </p>
+          </div>
+
+          <aside class="about-card reveal" aria-label="Quick facts">
+            <h3 class="card-kicker">Profile</h3>
+            <ul class="facts-list">
+              <li>
+                <span class="fact-label">Degree</span>
+                <span class="fact-value">B.S. Computer Science</span>
+              </li>
+              <li>
+                <span class="fact-label">Standing</span>
+                <span class="fact-value">4th Year Student</span>
+              </li>
+              <li>
+                <span class="fact-label">Location</span>
+                <span class="fact-value">Lipa City, Batangas</span>
+              </li>
+              <li>
+                <span class="fact-label">Focus</span>
+                <span class="fact-value">AI, Web &amp; Assistive Tech</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">02 / Selected Work</span>
+            <h2 class="section-title" id="projects-heading">Featured Projects &amp; Case Studies</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by category" hidden>
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="code" aria-pressed="false">Web &amp; Code</button>
+            <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Design</button>
+            <button type="button" class="filter-btn" data-filter="experiment" aria-pressed="false">Experiments</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Featured Project: SIGNSENSE -->
+          <article class="project-card project-card-featured reveal" data-category="code">
+            <div class="project-thumb thumb-1" aria-hidden="true">
+              <div class="thumb-ui">
+                <span class="thumb-bar"></span>
+                <span class="thumb-bar short"></span>
+                <div class="thumb-grid-mini">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-year">Featured · AI &amp; Web</span>
+                <span class="project-type">Thesis / Capstone</span>
+              </div>
+              <h3 class="project-title">SIGNSENSE — Filipino Sign Language AI Engine</h3>
+              <p class="project-desc">
+                Sign Language Interpretation and Gesture Neural System for Enhanced Natural Sign
+                Communication Engine. A web-based AI system that recognizes selected Filipino Sign
+                Language (FSL) gestures and converts them into readable text and spoken audio—bridging
+                communication in schools, healthcare, and public services without extra hardware.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Web AI</li>
+                <li>Gesture Recognition</li>
+                <li>Text-to-Speech</li>
+                <li>FSL Assistive Tech</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-link case-study-btn" data-project="signsense">
+                  Read Case Study
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+                <a href="https://github.com/mecha-Dgt/SignSenseV2" target="_blank" rel="noopener noreferrer" class="btn-link muted">
+                  GitHub Repository &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample slots hidden until ready to add more projects
+          <article class="project-card reveal" data-category="design">
+            ...
+          </article>
+          <article class="project-card reveal" data-category="experiment">
+            ...
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Capabilities</span>
+          <h2 class="section-title" id="skills-heading">Skills &amp; Tech Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3 class="skill-card-title">Engineering</h3>
+            <p class="skill-card-desc">Writing clean, maintainable code for the web and command line.</p>
+            <ul class="skill-pills">
+              <li>HTML5 &amp; Semantic Markup</li>
+              <li>Modern CSS &amp; Grid/Flex</li>
+              <li>JavaScript (ES2024)</li>
+              <li>TypeScript</li>
+              <li>Python</li>
+              <li>React</li>
+              <li>SQL &amp; SQLite</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-card-title">Design &amp; Product</h3>
+            <p class="skill-card-desc">Shaping interfaces that feel intuitive, calm, and accessible.</p>
+            <ul class="skill-pills">
+              <li>UI/UX Design</li>
+              <li>Figma &amp; Prototyping</li>
+              <li>Design Systems</li>
+              <li>Accessibility (WCAG)</li>
+              <li>User Interviews</li>
+              <li>Responsive Typography</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-card-title">Workflow &amp; Generalist</h3>
+            <p class="skill-card-desc">Bridging disciplines to move projects from idea to launch.</p>
+            <ul class="skill-pills">
+              <li>Git &amp; GitHub</li>
+              <li>Linux / Shell</li>
+              <li>Technical Writing</li>
+              <li>Data Visualization</li>
+              <li>Rapid Prototyping</li>
+              <li>Team Facilitation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Journey</span>
+          <h2 class="section-title" id="experience-heading">Experience &amp; Education</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-date">May 2026 — Aug 2026</div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Encoder</h3>
+              <p class="timeline-org">Lipa City Government · Lipa City, Philippines</p>
+              <p class="timeline-desc">
+                Entered and updated numerical data, codes, and text in company systems; double-checked
+                records for accuracy and quality compliance; and maintained strict confidentiality to
+                prevent data loss.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-date">4th Year · Present</div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">SIGNSENSE — Lead / Co-Developer</h3>
+              <p class="timeline-org">Capstone &amp; Research Project</p>
+              <p class="timeline-desc">
+                Developing a web-based AI gesture recognition and speech synthesis engine for
+                Filipino Sign Language (FSL) to support accessible communication in schools,
+                healthcare, and public services.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-date">2023 — Current</div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Bachelor of Science in Computer Science</h3>
+              <p class="timeline-org">Kolehiyo ng Lungsod ng Lipa · Lipa City</p>
+              <p class="timeline-desc">
+                Currently a 4th-year CS student focusing on software engineering, machine learning,
+                web technologies, and human-centered system design.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-date">2022 — 2023</div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Bachelor of Science in Computer Science</h3>
+              <p class="timeline-org">AMA Computer College · Lipa City</p>
+              <p class="timeline-desc">
+                Foundational coursework in computer science, programming, and computing systems.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Contact</span>
+          <h2 class="section-title" id="contact-heading">Let's build something together.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-lead">
+              Whether you have an internship opportunity, a project idea, or just want to say hello,
+              my inbox is always open.
+            </p>
+
+            <div class="email-box">
+              <span class="email-label">Direct Email</span>
+              <div class="email-row">
+                <a href="mailto:jadandrei16@gmail.com" class="email-link">jadandrei16@gmail.com</a>
+                <button type="button" class="btn-copy" id="copy-email-btn" data-email="jadandrei16@gmail.com">
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="social-links" aria-label="Social links">
+              <a href="https://github.com/jadandrei" target="_blank" rel="noopener noreferrer" class="social-link">
+                <span>GitHub</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="https://github.com/mecha-Dgt/SignSenseV2" target="_blank" rel="noopener noreferrer" class="social-link">
+                <span>SIGNSENSE Repo</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="resume.html" target="_blank" rel="noopener noreferrer" class="social-link">
+                <span>Resume (PDF)</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required />
+                <span class="field-error" id="name-error" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+                <span class="field-error" id="email-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="subject">Topic</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship, collaboration, or hello" required />
+              <span class="field-error" id="subject-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about what you're working on..." required></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="year">2026</span> Jad Andrei G. Agsamosam. Lipa City, Batangas.</p>
+      <a href="#top" class="footer-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <dialog class="case-dialog" id="case-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <span class="dialog-kicker" id="dialog-type">Case Study</span>
+          <h2 class="dialog-title" id="dialog-title">Project Title</h2>
+        </div>
+        <button type="button" class="icon-btn" id="dialog-close" aria-label="Close case study">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body" id="dialog-body"></div>
+    </div>
+  </dialog>
+
+  <div class="sr-only" id="live-announcer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
