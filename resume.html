@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jad Andrei Agsamosam — Resume</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #050507;
+      --paper: #110e1a;
+      --border: rgba(168, 85, 247, 0.22);
+      --text: #f5f3ff;
+      --muted: #b4adc9;
+      --accent: #a855f7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 28px 16px 56px;
+    }
+
+    .toolbar {
+      max-width: 860px;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .sheet {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(24px, 4vw, 44px);
+    }
+
+    .resume-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    .resume-header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      letter-spacing: -0.02em;
+    }
+
+    .resume-sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 32px;
+    }
+
+    .aside {
+      border-right: 1px solid var(--border);
+      padding-right: 24px;
+      display: grid;
+      gap: 24px;
+      align-content: start;
+    }
+
+    .main-col {
+      display: grid;
+      gap: 24px;
+      align-content: start;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    h3 {
+      margin: 0 0 2px;
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: grid;
+      gap: 6px;
+    }
+
+    .edu-item + .edu-item,
+    .cert-item + .cert-item {
+      margin-top: 14px;
+    }
+
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 720px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .aside {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding-right: 0;
+        padding-bottom: 24px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .sheet {
+        background: #ffffff;
+        border: none;
+        padding: 0;
+        max-width: 100%;
+      }
+      h2 { color: #5b21b6; }
+      p, ul, .meta, .resume-sub { color: #333333; }
+      .resume-header, .aside { border-color: #d4d4d8; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn">&larr; Back to Portfolio</a>
+    <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header class="resume-header">
+      <h1>JAD ANDREI AGSAMOSAM</h1>
+      <p class="resume-sub">Lipa City, Philippines 4217 &middot; 09511165058 &middot; jadandrei16@gmail.com</p>
+    </header>
+
+    <div class="grid">
+      <aside class="aside">
+        <section>
+          <h2>Skills</h2>
+          <ul>
+            <li>Data entry</li>
+            <li>Data management</li>
+            <li>Data verification</li>
+            <li>Records management</li>
+            <li>File organization</li>
+            <li>Data protection</li>
+            <li>Computer skills</li>
+            <li>Customer service</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="edu-item">
+            <h3>Kolehiyo ng Lungsod ng Lipa</h3>
+            <p>Lipa City<br />Bachelor of Science: Computer Science<br />2023 &ndash; Current</p>
+          </div>
+          <div class="edu-item">
+            <h3>AMA Computer College</h3>
+            <p>Lipa City<br />Bachelor of Science: Computer Science<br />2022 &ndash; 2023</p>
+          </div>
+        </section>
+      </aside>
+
+      <div class="main-col">
+        <section>
+          <h2>Summary</h2>
+          <p>
+            Processes numerical data, codes and text with care to maintain precise company records.
+            Follows work orders, filing standards and confidentiality procedures to meet customer
+            specifications and protect information.
+          </p>
+        </section>
+
+        <section>
+          <h2>Experience</h2>
+          <h3>Encoder</h3>
+          <div class="meta">Lipa City Government | Lipa City, Philippines | May 2026 &ndash; Aug 2026</div>
+          <ul>
+            <li>Entered numerical data, codes and text from source material into computer-compatible storage and processing devices.</li>
+            <li>Performed data updates on information in the company system.</li>
+            <li>Double-checked completed work to support continuous accuracy and adherence to quality measures.</li>
+            <li>Carefully followed work orders to meet customer specifications and quality requirements.</li>
+            <li>Completed relevant paperwork and filing accurately and swiftly, maintaining precise, up-to-date records.</li>
+            <li>Followed strict confidentiality measures to avoid information breaches and data loss.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Certifications</h2>
+          <div class="cert-item">
+            <h3>National Certificate for Computer Systems Servicing NC II</h3>
+            <p>Rubiks Manpower Training Center</p>
+          </div>
+          <div class="cert-item">
+            <h3>National Certificate for Bread and Pastry Production NC II</h3>
+            <p>Rubiks Manpower Training Center</p>
+          </div>
+          <div class="cert-item">
+            <h3>National Certificate for Barista NC II</h3>
+            <p>Rubiks Manpower Training Center</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
